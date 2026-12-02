@@ -349,6 +349,9 @@ https://stream.4fun.tv:8888/hls/4f.m3u8
 
 #EXTINF:-1 tvg-id="MusicBoxPolska.cz",Music Box Polska 🇵🇱
 
+#EXTINF:-1 tvg-id="RADIOCLUBDJTV.cz",RADIO CLUB DJ TV 🇵🇱
+https://radioclubdj.pro/stream/tv.m3u8
+
 #EXTINF:-1 tvg-id="VantageRock",VantageRock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
 
