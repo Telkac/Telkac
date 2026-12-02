@@ -473,6 +473,22 @@ http://185.188.188.237:5000/live/premiersport2/playlist.m3u8
 
 #EXTINF:-1,Prima Sport CZ
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+
+#EXTINF:-1 tvg-id="TVPSport.cz",TVP Sport
+http://91.226.96.110:5555/tvpsport/index.m3u8
+#EXTINF:-1 tvg-id="PolsatSport1.cz",Polsat Sport 1
+http://57.128.210.196:8080/193/index.m3u8
+#EXTINF:-1 tvg-id="PolsatSport2.cz",Polsat Sport 2
+http://57.128.210.196:8080/195/index.m3u8
+#EXTINF:-1 tvg-id="PolsatSport3.cz",Polsat Sport 3
+http://57.128.210.196:8080/192/index.m3u8
+#EXTINF:-1 tvg-id="PolsatSportPremium1.cz",Polsat Sport Premium 1
+http://46.149.222.219:18002/polsatsportpremium1
+#EXTINF:-1 tvg-id="PolsatSportPremium2.cz",Polsat Sport Premium 2
+http://46.149.222.219:18002/polsatsportpremium2
+#EXTINF:-1 tvg-id="PolsatSportFight.cz",Polsat Sport Fight
+http://92.114.85.87:8016/play/a00b/index.m3u8
+
 #EXTINF:-1,ORF Sport+ 
 https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
 
