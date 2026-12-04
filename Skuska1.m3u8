@@ -1384,6 +1384,12 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?o
 #EXTINF:30,Armin van Buuren - Everlasting.mp3
 https://armin-van-buuren-everlasting.mp3uk.net/load/e0f889a023c36ff4.mp3
 
+EXTINF:-1,Example Video Title
+https://youtu.be/QTzNV_aD0p8?is=pEg6h7UEXvKdgoQx
+EXTINF:-1,Example Video Title
+https://youtu.be/QTzNV_aD0p8?is=pEg6h7UEXvKdgoQx.mp.3
+
+
 Slovensko 🇸🇰
 4K ikona     【4K】
 Česko 🇨🇿 
