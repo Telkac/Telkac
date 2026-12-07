@@ -914,11 +914,7 @@ https://stream.profi-net.sk/tmr/STREAM43.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="Live kamery" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/39/Camera_video.PNG" group-title="Živé kamery",Live kamera
 https://stream.profi-net.sk/tmr/STREAM44.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="Live kamery" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/39/Camera_video.PNG" group-title="Živé kamery",Live kamera
-https://stream.profi-net.sk/tmr/STREAM50.stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="Live kamery" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/39/Camera_video.PNG" group-title="Živé kamery",Live kamera
 https://stream.profi-net.sk/tmr/STREAM51.stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="Live kamery" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/39/Camera_video.PNG" group-title="Živé kamery",Live kamera
-https://stream.profi-net.sk/tmr/STREAM52.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="Live kamery" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/39/Camera_video.PNG" group-title="Živé kamery",Live kamera
 https://stream.profi-net.sk/tmr/STREAM3.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="Live kamery" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/39/Camera_video.PNG" group-title="Živé kamery",Live kamera New York (Times Square)
@@ -1274,58 +1270,22 @@ https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=2l
 #EXTINF:0,Record Супердискотека 90хᴴᴰ
 https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=meuE-vlQdfRMdA3WeExxHQ&e=2066519858&scheme=https
 
-
-#EXTINF:-1 group-title="Spor",CANAL+ SPORT HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd
-#EXTINF:-1 group-title="Spor",CANAL+ SPORT 2 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd
-#EXTINF:-1 group-title="Spor",CANAL+ SPORT 3 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd
-#EXTINF:-1 group-title="Spor",CANAL+ SPORT 4 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd
-#EXTINF:-1 group-title="Spor",CANAL+ SPORT 5 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd
-#EXTINF:-1 group-title="Spor",CANAL+ Sport 6 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd
-#EXTINF:-1 group-title="Спорт",CANAL+ Sport 7 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd
-#EXTINF:-1 group-title="Спорт",CANAL+ Sport 8 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd
-#EXTINF:-1 group-title="Спорт",NOVA SPORT 1 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport1/live_fullhd
-#EXTINF:-1 group-title="Спорт",NOVA SPORT 2 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport2/live_fullhd
-#EXTINF:-1 group-title="Спорт",NOVA SPORT 3 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport3/live_fullhd
-#EXTINF:-1 group-title="Спорт",NOVA SPORT 4 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport4/live_fullhd
-#EXTINF:-1 group-title="Спорт",NOVA SPORT 5 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport5/live_fullhd
-#EXTINF:-1 group-title="Спорт",NOVA SPORT 6 HD
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport6/live_fullhd
-
 #EXTINF:-1,Russian Relax 
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
-
-#EXTINF:-1,Sky Sports 1 
-http://45.228.234.9:8000/play/a06b/index.m3u8
-
-#EXTINF:-1,Claro Sports 
-http://45.228.234.9:8000/play/a06i/index.m3u8
 
 #EXTINF:-1,Match Premier.ru 
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 
-#EXTINF:-1 tvg-id="MaxSport1.bg@SD",Max Sport 1 (720p)
+#EXTINF:-1 tvg-id="MaxSport1.cz",Max Sport 1 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36x
 http://213.91.179.28:8000/play/a0as
-#EXTINF:-1 tvg-id="MaxSport2.bg@SD",Max Sport 2 (720p)
+#EXTINF:-1 tvg-id="MaxSport2.czz",Max Sport 2 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://213.91.179.28:8000/play/a0at
-#EXTINF:-1 tvg-id="MaxSport3.bg@SD",Max Sport 3 (720p)
+#EXTINF:-1 tvg-id="MaxSport3.cz",Max Sport 3 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://213.91.179.28:8000/play/a0ar
-#EXTINF:-1 tvg-id="MaxSport4.bg@SD",Max Sport 4
+#EXTINF:-1 tvg-id="MaxSport4.cz",Max Sport 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a05n
 
@@ -1349,8 +1309,6 @@ http://88.212.7.14/live/sport2_hun/index.m3u8
 http://141.94.193.53:80/Duna_World_M4_Sport+_HD/index.m3u8
 #EXTINF:-1,M4 Sport
 http://141.94.193.53:80/M4_Sport_HD/index.m3u8
-#EXTINF:-1,M5
-http://141.94.193.53:80/M5_HD/index.m3u8
 #EXTINF:-1,Arena4
 http://141.94.193.53:80/Arena4_HD/index.m3u8
 #EXTINF:-1,Sport 1 HD
@@ -1364,30 +1322,8 @@ http://141.94.193.53:80/Eurosport_2_HD/index.m3u8
 #EXTINF:-1,Match4 HD
 http://141.94.193.53:80/Match4_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlusSportSK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304" group-title="Sports",Canal+ Sport SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport2SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739" group-title="Sports",Canal+ Sport 2 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport3SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810" group-title="Sports",Canal+ Sport 3 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport4SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820" group-title="Sports",Canal+ Sport 4 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport5SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829" group-title="Sports",Canal+ Sport 5 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport6SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229" group-title="Sports",Canal+ Sport 6 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport7SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245" group-title="Sports",Canal+ Sport 7 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-id="CanalPlusSport8SK.sk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257" group-title="Sports",Canal+ Sport 8 SK
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
-
 #EXTINF:30,Armin van Buuren - Everlasting.mp3
 https://armin-van-buuren-everlasting.mp3uk.net/load/e0f889a023c36ff4.mp3
-
-EXTINF:-1,Example Video Title
-https://youtu.be/QTzNV_aD0p8?is=pEg6h7UEXvKdgoQx
-EXTINF:-1,Example Video Title
-https://youtu.be/QTzNV_aD0p8?is=pEg6h7UEXvKdgoQx.mp.3
 
 #EXTINF:-1,QTzNV aD0p8
 https://youtu.be/QTzNV_aD0p8?is=7TOPG998AEwZUh9m
