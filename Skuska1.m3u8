@@ -1110,6 +1110,16 @@ http://45.129.141.180:9981/stream/channelid/1363722412?profile=pass
 #EXTVLCOPT:network-caching=1000
 http://45.129.141.180:9981/stream/channelid/1061151849?profile=pass
 
+#EXTINF:-1,Ziggosport 1
+http://195.184.91.188:8080/play/ziggosport/index.m3u8
+#EXTINF:-1,Ziggosport 2
+http://195.184.91.188:8080/play/a00p/index.m3u8
+#EXTINF:-1,Ziggosport 3
+http://195.184.91.188:8080/play/a00q/index.m3u8
+#EXTINF:-1,Ziggosport 4
+http://195.184.91.188:8080/play/a00r/index.m3u8
+#EXTINF:-1,Ziggosport 5
+http://195.184.91.188:8080/play/a00s/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00307.jpg",Relaxon
 http://iptv.prosto.tv:7000/ch317/video.m3u8
