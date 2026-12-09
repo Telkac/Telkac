@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST:Luky IPTV
-#EXTM3U url-tvg="https://www.open-epg.com/files/slovakia.xml.gz"
+#EXTM3U url-tvg="https://www.open-epg.com/files/czech.xml.gz"
 
 #EXTINF:-1 tvg-id="Jednotka.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jednotka.png" group-title="Všeobecné",Jednotka
 http://88.212.7.14/live/test_jednotka_25p/playlist.m3u8
