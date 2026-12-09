@@ -130,7 +130,7 @@ http://88.212.15.50/live/warner_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="Epic Drama.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/epicdrama.png" group-title="Všeobecné",Epic Drama
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Story4 (cz).cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/story4.png" group-title="Všeobecné",Story 4
+#EXTINF:-1 tvg-id="Story4.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/story4.png" group-title="Všeobecné",Story 4
 http://88.212.7.14/live/story_4_cze_atk/index.m3u8
 #EXTINF:-1 tvg-id="MarkizaPlus1.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/sleduj-tv/transparent-logos/refs/heads/main/picons/markiza.png" group-title="Všeobecné",Markiza +1 (hodina dozadu)
 http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8
@@ -148,13 +148,13 @@ http://212.102.38.45/live/test_joj_family_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Prima LOVE.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primalovehd.png" group-title="Všeobecné",Prima love SK
 http://88.212.7.14/live/prima_love_avc_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="JOJ Svet.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://static.sweet.tv/images/icons/channels/v2/1602-joj-svet-hd.png" group-title="Dokumentárne",JOJ Svet
+#EXTINF:-1 tvg-id="JOJSvet.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://static.sweet.tv/images/icons/channels/v2/1602-joj-svet-hd.png" group-title="Dokumentárne",JOJ Svet
 http://212.102.38.45/live/test_joj_svet/playlist.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel.cz" tvg-name="Discovery" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/discoverychannel.png" group-title="Dokumentárne",Discovery
 http://212.102.38.45/live/test_discovery_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="InvestigationDiscovery.cz",Investigation Discovery
+#EXTINF:-1 tvg-id="ID.cz",Investigation Discovery
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="Travel Channel.cz" tvg-name="Discovery" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/travelchannel.png" group-title="Dokumentárne",Travel Channel
+#EXTINF:-1 tvg-id="TravelChannel.cz" tvg-name="Discovery" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/travelchannel.png" group-title="Dokumentárne",Travel Channel
 http://212.102.38.45/live/test_travel_channel_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Travel XP.cz" tvg-name="" tvg-logo="" group-title="Dokumentárne",Travel Channel XP
 http://88.212.7.14/live/travel_xp/index.m3u8
@@ -162,7 +162,7 @@ http://88.212.7.14/live/travel_xp/index.m3u8
 http://212.102.38.45/live/test_lovenature/playlist.m3u8
 #EXTINF:-1 tvg-id="Animal Planet.cz" tvg-name="Discovery" tvg-logo="http://www.fontedecanais.tv/logos/canais/animalplanet.png" group-title="Dokumentárne",Animal Planet
 http://212.102.38.45/live/test_animal_planet_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="National Geographic HD.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/nationalgeographic.png" group-title="Dokumentárne",National Geographic
+#EXTINF:-1 tvg-id="NationalGeographic.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/nationalgeographic.png" group-title="Dokumentárne",National Geographic
 http://212.102.38.45/live/test_ngc/playlist.m3u8
 #EXTINF:-1 tvg-id="National Geographic Wild.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/natgeowild.png" group-title="Dokumentárne",Nat Geo Wild
 http://212.102.38.45/live/test_ngw/playlist.m3u8
@@ -176,9 +176,9 @@ http://185.188.188.237:5000/live/viasatnature/playlist.m3u8
 http://185.188.188.237:5000/live/viasatexplore/playlist.m3u8
 #EXTINF:-1 tvg-id="Viasat History.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/viasathistory.png" group-title="Dokumentárne",Viasat History
 http://185.188.188.237:5000/live/viasathistory/playlist.m3u8
-#EXTINF:-1 tvg-id="History Channel.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Dokumentárne",History
+#EXTINF:-1 tvg-id="History.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Dokumentárne",History
 http://212.102.38.45/live/test_history/playlist.m3u8
-#EXTINF:-1 tvg-id="History Channel 2.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Dokumentárne",History 2
+#EXTINF:-1 tvg-id="History2.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Dokumentárne",History 2
 http://88.212.15.50/live/test_h2/playlist.m3u8
 http://88.212.15.19/live/test_h2/playlist.m3u8
 #EXTINF:-1 tvg-id="CS History.cz" tvg-name="CShistory " tvg-logo="https://www.jojgroup.sk/wp-content/uploads/CS-history-2.png" group-title="Dokumentárne",CS History
