@@ -91,15 +91,15 @@ http://212.102.38.45/live/test_hbo3_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Film+.cz" tvg-name="Film+" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/filmplus.png" group-title="Všeobecné",Film+
 http://212.102.38.45/live/test_film_plus_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FILMBOXPlusOne.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/filmbox.png" group-title="Všeobecné",FILMBOX+ One
+#EXTINF:-1 tvg-id="FILMBOXPlusOne.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://images.open-epg.com/17129.png" group-title="Všeobecné",FILMBOX+ One
 http://212.102.38.45/live/test_filmbox/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/filmboxpremium.png" group-title="Všeobecné",FILMBOX+ Hits
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://images.open-epg.com/20299530.png" group-title="Všeobecné",FILMBOX+ Hits
 http://212.102.38.45/live/test_film_boxpremium_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/filmboxextra.png" group-title="Všeobecné",FILMBOX+ Emotion
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://images.open-epg.com/20299529.png" group-title="Všeobecné",FILMBOX+ Emotion
 http://212.102.38.45/live/test_film_boxextra_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusloveAndcrime.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/filmboxstars.png" group-title="Všeobecné",FILMBOX+ Love & Crime
+#EXTINF:-1 tvg-id="FILMBOXPlusloveAndcrime.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://images.open-epg.com/20299531.png" group-title="Všeobecné",FILMBOX+ Love & Crime
 http://212.102.38.45/live/test_filmbox_plus_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusComedy.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/filmboxfamily.png" group-title="Všeobecné",FILMBOX+ Comedy
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://images.open-epg.com/20299528.png" group-title="Všeobecné",FILMBOX+ Comedy
 http://212.102.38.45/live/test_filmbox_family_atk_1200/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cinemax.cz" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/cinemax.png" group-title="Všeobecné",Cinemax
@@ -203,7 +203,7 @@ http://212.102.38.45/live/test_parpika_tv_sd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mňam TV.cz" tvg-name="" tvg-logo="https://imnam.cz/wp-content/uploads/2024/11/Logo_Mnam_2022-2.png" group-title="Dokumentárne",Mňam TV
 
-#EXTINF:-1 tvg-id="Fishing and Hunting.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/fishingandhunting.png" group-title="Dokumentárne",Fishing and Hunting
+#EXTINF:-1 tvg-id="FishingAndHunting.cz"" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/fishingandhunting.png" group-title="Dokumentárne",Fishing and Hunting
 http://212.102.38.45/live/test_fishing_hunting/playlist.m3u8
 #EXTINF:-1 tvg-id="Hunt Fish TV.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="" group-title="Dokumentárne",Hunt Fish TV
 https://streams2.sofast.tv/sofastplayout/WiseM3U8_2/master.m3u8
