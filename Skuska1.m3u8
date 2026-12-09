@@ -2,7 +2,7 @@
 #PLAYLIST:Luky IPTV
 #EXTM3U url-tvg="https://www.open-epg.com/files/slovakia.xml.gz"
 
-#EXTINF:-1 tvg-id="Jednotka.sk" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jednotka.png" group-title="Všeobecné",Jednotka
+#EXTINF:-1 tvg-id="Jednotka.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jednotka.png" group-title="Všeobecné",Jednotka
 http://88.212.7.14/live/test_jednotka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Dvojka.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/dvojka.png" group-title="Všeobecné",Dvojka
 http://212.102.38.45/live/test_dvojka_25p/playlist.m3u8
@@ -14,13 +14,13 @@ http://212.102.38.45/live/test_joj_25p/playlist.m3u8
 http://212.102.38.45/live/test_dajto_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Doma.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/doma.png" group-title="Všeobecné",Doma
 http://212.102.38.45/live/test_doma_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="Markíza KRIMI.sk" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/markizakrimi.png" group-title="Všeobecné",Markiza Krimi
+#EXTINF:-1 tvg-id="MarkizaKRIMI.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/markizakrimi.png" group-title="Všeobecné",Markiza Krimi
 http://88.212.7.14/live/test_markiza_krimi_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Markíza KLASIK.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/markizaklasik.png" group-title="Všeobecné",Markiza Klasik
 http://88.212.7.14/live/markiza_klasik_hevc/index.m3u8
 #EXTINF:-1 tvg-id="JOJ Plus.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jojplus.png" group-title="Všeobecné",JOJ Plus
 http://212.102.38.45/live/test_pluska_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="JOJ Krimi.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jojkrimi.png" group-title="Všeobecné",JOJ Krimi
+#EXTINF:-1 tvg-id="JOJKRIMI.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jojkrimi.png" group-title="Všeobecné",JOJ Krimi
 http://212.102.38.45/live/test_wau_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TA3.cz" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/ta3.png" tvg-id="TA3.sk" group-title="Všeobecné",TA3
@@ -28,9 +28,9 @@ http://212.102.38.45/live/test_ta3_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="JOJ 24.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://i.imgur.com/owEVXRE.png" group-title="Všeobecné",JOJ 24
 #EXTVLCOPT:http-referrer=https://media.joj.sk/
 https://live.cdn.joj.sk/live/andromeda/joj_news-720.m3u8
-#EXTINF:-1 tvg-id="RTVS 24.sk" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/rtvs24.png" group-title="Všeobecné",RTVS 24
+#EXTINF:-1 tvg-id="STVR24.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/rtvs24.png" group-title="Všeobecné",RTVS 24
 http://212.102.38.45/live/test_trojka_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="ČT24.cz" tvg-url="ct24.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://i.imgur.com/pUMRFs1.png" group-title="Všeobecné",ČT24
+#EXTINF:-1 tvg-id="CT24.cz" tvg-url="ct24.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://i.imgur.com/pUMRFs1.png" group-title="Všeobecné",ČT24
 http://212.102.38.45/live/test_ct24_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="CNN Prima News.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/cnnprimanews.png" group-title="Všeobecné",CNN Prima News
 http://212.102.38.45/live/test_cnn_pirma_news/playlist.m3u8
@@ -42,11 +42,11 @@ http://212.102.38.45/live/test_cnn_pirma_news/playlist.m3u8
 http://212.102.38.45/live/test_ct1_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="ČT2.cz" tvg-url="ct2.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://i.imgur.com/HpnGC6A.png" group-title="Všeobecné",ČT2
 http://212.102.38.45/live/test_ct2_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Nova.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/nova.png" group-title="Všeobecné",Nova
+#EXTINF:-1 tvg-id="NOVAAD.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/nova.png" group-title="Všeobecné",Nova
 http://212.102.38.45/live/nova_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Prima.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/prima.png" group-title="Všeobecné",Prima
+#EXTINF:-1 tvg-id="PrimaAD.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/prima.png" group-title="Všeobecné",Prima
 http://212.102.38.45/live/prima_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Nova Cinema.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novacinema.png" group-title="Všeobecné",Nova Cinema
+#EXTINF:-1 tvg-id="NovaCINEMA.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novacinema.png" group-title="Všeobecné",Nova Cinema
 http://212.102.38.45/live/nova_cinema_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Nova Action.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/novaaction.png" group-title="Všeobecné",Nova Action
 http://212.102.38.45/live/nova_action_avc_25p/playlist.m3u8
@@ -60,7 +60,7 @@ http://212.102.38.45/live/test_nova_lady_hevc_25p/playlist.m3u8
 http://185.188.188.237:5000/live/primacool/playlist.m3u8
 #EXTINF:-1 tvg-id="Prima LOVE.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primalovehd.png" group-title="Všeobecné",Prima love
 http://185.188.188.237:5000/live/primalove/playlist.m3u8
-#EXTINF:-1 tvg-id="Prima ZOOM.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primazoomhd.png" group-title="Všeobecné",Prima ZOOM
+#EXTINF:-1 tvg-id="PrimaZoom.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primazoomhd.png" group-title="Všeobecné",Prima ZOOM
 http://212.102.38.45/live/test_prima_zoom_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Prima MAX.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primamaxhd.png" group-title="Všeobecné",Prima MAX
 http://185.188.188.237:5000/live/primamax/playlist.m3u8
@@ -389,7 +389,7 @@ http://212.102.38.45/live/test_joj_sport_hd_hevc/playlist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
-#EXTINF:-1 tvg-id="" group-title="" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jojsport2.png",JOJ SPORT 2
+#EXTINF:-1 tvg-id="JOJSport2.cz" group-title="" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/jojsport2.png",JOJ SPORT 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cbcs.mpd
 
