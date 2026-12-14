@@ -476,6 +476,7 @@ http://185.188.188.237:5000/live/premiersport2/playlist.m3u8
 
 #EXTINF:-1,Prima Sport CZ
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 
 #EXTINF:-1 tvg-id="TVPSport.cz",TVP Sport
 http://91.226.96.110:5555/tvpsport/index.m3u8
