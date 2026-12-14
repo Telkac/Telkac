@@ -209,10 +209,12 @@ http://212.102.38.45/live/test_fishing_hunting/playlist.m3u8
 https://streams2.sofast.tv/sofastplayout/WiseM3U8_2/master.m3u8
 #EXTINF:-1 tvg-id="Sports Fishing.cz" tvg-name="" tvg-logo="https://media.unreel.me/prod/freelivesports/logo/4f11d7b4-99e6-447e-b517-10dbb827a67c" tvg-chno="", Sports Fishing
 https://amg00585-amg00585c12-sportstribal-emea-5521.playouts.now.amagi.tv/playlist/amg00585-sportstribaltvfast-sportsfishing-sportstribalemea/playlist.m3u8
-#EXTINF:-1 tvg-id="",Just.fishing
+#EXTINF:-1 tvg-id="Just.fishing.cz",Just.fishing
 https://jmp2.uk/plu-61b33085897b9d000702b72e.m3u8
+#EXTINF:-1 tvg-id="FISH_T.czV",FISH TV
+http://170.83.16.50/FISH_TV/index.m3u8
 
-#EXTINF:-1 tvg-id="Travel XP 4K.cz" tvg-name="Travel XP 4K" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/travelchannel.png" group-title="Dokumentárne",Travel XP    【4K】
+#EXTINF:-1 tvg-id="Travel XP.cz" tvg-name="Travel XP 4K" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/travelchannel.png" group-title="Dokumentárne",Travel XP    【4K】
 http://88.212.7.14/live/travel_xp_4k/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/lovenature.png" group-title="Dokumentárne",Love Nature    【4K】
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
