@@ -145,9 +145,9 @@ http://88.212.7.14/live/test_nova_int_25p/playlist.m3u8
 http://88.212.7.14/live/test_prima_plus_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Prima COOL SK.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://staticeu.sweet.tv/images/icons/channels/v2/863-prima-cool-hd.png" group-title="Všeobecné",Prima COOL SK
 http://212.102.38.45/live/prima_cool_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Prima Krimi SK.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primakrimi.png" group-title="Všeobecné",Prima KRIMI SK
+#EXTINF:-1 tvg-id="Prima KRIMI SK.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primakrimi.png" group-title="Všeobecné",Prima KRIMI SK
 http://212.102.38.45/live/prima_krimi_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="Prima LOVE.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primalovehd.png" group-title="Všeobecné",Prima LOVE SK
+#EXTINF:-1 tvg-id="Prima LOVE SK.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/primalovehd.png" group-title="Všeobecné",Prima LOVE SK
 http://88.212.7.14/live/prima_love_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="JOJ Family.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/jojfamilyhd.png" group-title="Všeobecné",JOJ Family SK
 http://212.102.38.45/live/test_joj_family_hevc_25p/playlist.m3u8
@@ -160,7 +160,7 @@ http://212.102.38.45/live/test_discovery_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="TravelChannel.cz" tvg-name="Discovery" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/travelchannel.png" group-title="Dokumentárne",Travel Channel
 http://212.102.38.45/live/test_travel_channel_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="Travel XP.cz" tvg-name="" tvg-logo="" group-title="Dokumentárne",Travel Channel XP
+#EXTINF:-1 tvg-id="Travelxp HD.cz" tvg-name="" tvg-logo="" group-title="Dokumentárne",Travel Channel XP
 http://88.212.7.14/live/travel_xp/index.m3u8
 #EXTINF:-1 tvg-id="Love Nature.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/lovenature.png" group-title="Dokumentárne",Love Nature
 http://212.102.38.45/live/test_lovenature/playlist.m3u8
