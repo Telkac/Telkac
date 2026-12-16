@@ -480,8 +480,7 @@ http://185.188.188.237:5000/live/premiersport/playlist.m3u8
 http://185.188.188.237:5000/live/premiersport2/playlist.m3u8
 #EXTINF:-1 tvg-id="Premier Sport 3.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://oneplaysport.cz/assets/front/img/channels/ps_3.png" group-title="Sport",PREMIER SPORT 3
 
-#EXTINF:-1 tvg-id="PrimaSport.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://images.open-epg.com/24492455.png" group-title="Sport",PREMIER SPORT 1
-#EXTINF:-1,
+#EXTINF:-1 tvg-id="PrimaSport.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://images.open-epg.com/24492455.png" group-title="Sport",Prima Sport
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 
