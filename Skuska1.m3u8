@@ -436,26 +436,26 @@ http://185.188.188.234:80/NovaSport5/index.m3u8
 http://185.188.188.233:80/NovaSport6/index.m3u8
 
 
-#EXTINF:0 tvg-id="Canal+ Sport.cz" tvg-name="CANAL+ Sport (SK)" tvg-logo="https://ip-tv.dev/images/ico/9305.png" , CANAL+ Sport 1
+#EXTINF:0 tvg-id="CANALPlusSport.cz" tvg-name="CANAL+ Sport (SK)" tvg-logo="https://ip-tv.dev/images/ico/9305.png" , CANAL+ Sport 1
 
-#EXTINF:0 tvg-id="Canal+ Sport 2.cz" tvg-name="CANAL+ Sport 2 (SK)" tvg-logo="https://ip-tv.dev/images/ico/10110.png" , CANAL+ Sport 2
+#EXTINF:0 tvg-id="CANALPlusSport2.cz" tvg-name="CANAL+ Sport 2 (SK)" tvg-logo="https://ip-tv.dev/images/ico/10110.png" , CANAL+ Sport 2
 http://185.188.188.237:5000/live/canalsport2/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal+ Sport 3.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Canal%2B_Sport_2015.png" group-title="Sport",CANAL+ Sport 3
+#EXTINF:-1 tvg-id="CANALPlusSport3.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Canal%2B_Sport_2015.png" group-title="Sport",CANAL+ Sport 3
 
-#EXTINF:-1 tvg-id="Canal+ Sport 4.cz",Canal+ Sport 4 SK
+#EXTINF:-1 tvg-id="CANALPlusSport4.cz",Canal+ Sport 4 SK
 
-#EXTINF:-1 tvg-id="Canal+ Sport 5.cz",Canal+ Sport 5 SK
+#EXTINF:-1 tvg-id="CANALPlusSport5.cz",Canal+ Sport 5 SK
 
-#EXTINF:-1 tvg-id="Canal+ Sport 6.cz",Canal+ Sport 6 SK
+#EXTINF:-1 tvg-id="CANALPlusSport6.cz",Canal+ Sport 6 SK
 
-#EXTINF:-1 tvg-id="Canal+ Sport 7.cz",Canal+ Sport 7 SK
+#EXTINF:-1 tvg-id="CANALPlusSport7.cz",Canal+ Sport 7 SK
 
-#EXTINF:-1 tvg-id="Canal+ Sport 8.cz",Canal+ Sport 8 SK
+#EXTINF:-1 tvg-id="CANALPlusSport8.cz",Canal+ Sport 8 SK
 
 
-#EXTINF:-1 tvg-id="Kanal 1 sport.cz" tvg-name="Kanal 1 sport" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/kanal1sport.png" group-title="Sport",Kanal 1 sport
+#EXTINF:-1 tvg-id="Kanal1Sport.cz" tvg-name="Kanal 1 sport" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/kanal1sport.png" group-title="Sport",Kanal 1 sport
 http://185.188.188.237:5000/live/arenasport1/playlist.m3u8
-#EXTINF:-1 tvg-id="Kanal 1 xtra.cz" tvg-name="Kanal 1 xtra" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/kanal1xtra.png" group-title="Sport",Kanal 1 xtra
+#EXTINF:-1 tvg-id="Kanal1Xtra.cz" tvg-name="Kanal 1 xtra" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/kanal1xtra.png" group-title="Sport",Kanal 1 xtra
 http://185.188.188.237:5000/live/arenasport2/playlist.m3u8
 
 
