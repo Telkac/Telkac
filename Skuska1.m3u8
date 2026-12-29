@@ -661,7 +661,7 @@ https://antik.streaming.tivio.studio/channels/IxLi19VRasgu94bIaXbH/index.m3u8
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 group-title="SuperYacht TV.cz",SuperYacht TV
 https://dash3.antik.sk/live/test_superyacht/playlist.m3u8
-#EXTINF:-1 group-title="PARK TV.cz", PARK TV
+#EXTINF:-1 group-title="ParkTV.cz", PARK TV
 https://dash2.antik.sk/live/test_park_tv/playlist.m3u8
 
 
@@ -669,7 +669,7 @@ https://dash2.antik.sk/live/test_park_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Europa 2.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Radio.svg/2048px-Radio.svg.png" group-title="Slovenské rádia",Europa 2
 
-#EXTINF:-1 $ExtFilter="Radio" radio="true" group-title="Slovenské rádia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Radio.svg/2048px-Radio.svg.png",Fun Radio
+#EXTINF:-1 tvg-id="FunRadio.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://images.open-epg.com/12112.png" group-title="Slovenské rádia",Fun Radio
 http://stream.funradio.sk:8000/fun128.mp3
 #EXTINF:-1 $ExtFilter="Radio" radio="true" group-title="Slovenské rádia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Radio.svg/2048px-Radio.svg.png",Radio Kosice
 http://stream.ecce.sk:8000/radiokosice-128.mp3
