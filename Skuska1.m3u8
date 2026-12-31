@@ -988,6 +988,8 @@ https://corfulive.gr/Akron/Akron.m3u8
 
 #EXTINF:-1 tvg-id="Aquarium 4K" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/aquarium.png" group-title="Živé kamery",Aquarium 4K
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=191yc7ul
+#EXTINF:-1 tvg-id="M3U_World_4K" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/aquarium.png" group-title="Živé kamery",M3U_World_4K
+https://m3uworld4k.paid4k.workers.dev/index.m3u8
 
 #EXTINF:-1 tvg-id="PolsatSport1.cz",Polsat Sport 1 🇵🇱
 http://cdn-s-lb2.pluscdn.pl/lv/1544303/939/dash/7f74b079/live.mpd
@@ -1321,6 +1323,11 @@ http://141.94.193.53:80/Eurosport_1_HD/index.m3u8
 http://141.94.193.53:80/Eurosport_2_HD/index.m3u8
 #EXTINF:-1,Match4 HD
 http://141.94.193.53:80/Match4_HD/index.m3u8
+
+#EXTINF:-1,Space_Live_powered_by_sen
+https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
+#EXTINF:-1,DroneTV
+https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 
 #EXTINF:30,Armin van Buuren - Everlasting.mp3
 https://armin-van-buuren-everlasting.mp3uk.net/load/e0f889a023c36ff4.mp3
