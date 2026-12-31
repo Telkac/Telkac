@@ -223,6 +223,8 @@ http://88.212.7.14/live/travel_xp_4k/index.m3u8
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
 #EXTINF:-1 group-title="ParkTV.cz", PARK TV
 https://dash2.antik.sk/live/test_park_tv/playlist.m3u8
+#EXTINF:-1 group-title="Home4K.cz", Home 4K    【4K】
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Jojko.cz" tvg-country="SK" tvg-language="Slovak" tvg-logo="https://static.sweet.tv/images/icons/channels/v2/815-jojko-hd.png" group-title="Detské",Jojko
 http://212.102.38.45/live/test_jojko_25p/playlist.m3u8
