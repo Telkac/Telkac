@@ -503,8 +503,10 @@ http://92.114.85.87:8002/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="PolsatSportFight.cz",Polsat Sport Fight
 http://92.114.85.87:8016/play/a00b/index.m3u8
 
-#EXTINF:-1,ORF Sport+ 
+#EXTINF:-1,ORF Sport+ 🇩🇪
 https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
+#EXTINF:-1,Sport 1 🇩🇪
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="M4 Sport.cz" tvg-country="CZ" tvg-language="Czech" tvg-logo="https://raw.githubusercontent.com/luvadcz/piconsserver/refs/heads/main/m4sport.png" group-title="Sport",M4 Sport
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
@@ -1330,6 +1332,7 @@ Poľsko 🇵🇱
 Portugalsko 🇵🇹
 Bulharsko 🇧🇬 
 Maďarsko 🇭🇺 
+Nemecko 🇩🇪
 Anglicko 🇬🇧
 Rusko 🇷🇺
 USA 🇺🇸
